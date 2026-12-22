@@ -1,53 +1,77 @@
-<h1>Hi 👋, My name is Hardik Joshi</h1>
-<p>I am a Software Engineer specializing in <strong>Agentic AI systems</strong>, I co-founded <strong>Zeus AI</strong>, an AI-powered automation platform for Salesforce users. I hold an M.S. in Information Systems from Northeastern University with a strong foundation in full-stack development, multi-agent orchestration, and cloud infrastructure.</p>
-<p>My experience spans designing RAG pipelines, vector database retrieval, event bus architectures, and agentic CI/CD workflows. I've worked across companies like Ipser Labs and Virim Infotech, building scalable React and Spring Boot applications, and served as a Teaching Assistant for graduate-level Software Engineering for 3 semesters.</p>
-<p>I thrive at the intersection of AI and engineering — whether it's reducing token costs 4x, cutting pipeline execution time, or deploying agents that save users 10+ hours a week.</p>
+<!--
+  The animated graphics are in assets/: a desktop and a phone version of each, in dark and light.
+  The missing space in "prefers-color-scheme:dark" is on purpose. GitHub rewrites the spaced form for
+  anyone who fixes their theme, and then the phone images would show up on desktops.
+-->
 
-<h2>🚀 Languages and Tools I Use</h2>
 <p>
-<a target="_blank" href="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" style="display: inline-block;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="42" height="42" /></a>
-<a target="_blank" href="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" style="display: inline-block;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="42" height="42" /></a>
-<a target="_blank" href="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg" style="display: inline-block;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg" alt="go" width="42" height="42" /></a>
-<a target="_blank" href="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" style="display: inline-block;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="42" height="42" /></a>
-<a target="_blank" href="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" style="display: inline-block;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="42" height="42" /></a>
-<a target="_blank" href="https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original.svg" style="display: inline-block;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original.svg" alt="nextjs" width="42" height="42" /></a>
-<a target="_blank" href="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original-wordmark.svg" style="display: inline-block;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original-wordmark.svg" alt="vuejs" width="42" height="42" /></a>
-<a target="_blank" href="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" style="display: inline-block;"><img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="42" height="42" /></a>
-<a target="_blank" href="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" style="display: inline-block;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="42" height="42" /></a>
-<a target="_blank" href="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" style="display: inline-block;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="42" height="42" /></a>
-<a target="_blank" href="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" style="display: inline-block;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="42" height="42" /></a>
-<a target="_blank" href="https://cdn.worldvectorlogo.com/logos/django.svg" style="display: inline-block;"><img src="https://cdn.worldvectorlogo.com/logos/django.svg" alt="django" width="42" height="42" /></a>
-<a target="_blank" href="https://raw.githubusercontent.com/devicons/devicon/master/icons/spring/spring-original-wordmark.svg" style="display: inline-block;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/spring/spring-original-wordmark.svg" alt="spring" width="42" height="42" /></a>
-<a target="_blank" href="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" style="display: inline-block;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="42" height="42" /></a>
-<a target="_blank" href="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" style="display: inline-block;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="42" height="42" /></a>
-<a target="_blank" href="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" style="display: inline-block;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="42" height="42" /></a>
-<a target="_blank" href="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" style="display: inline-block;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="redis" width="42" height="42" /></a>
-<a target="_blank" href="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" style="display: inline-block;"><img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="sqlite" width="42" height="42" /></a>
-<a target="_blank" href="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" style="display: inline-block;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="42" height="42" /></a>
-<a target="_blank" href="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" style="display: inline-block;"><img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="42" height="42" /></a>
-<a target="_blank" href="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" style="display: inline-block;"><img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="azure" width="42" height="42" /></a>
-<a target="_blank" href="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" style="display: inline-block;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="42" height="42" /></a>
-<a target="_blank" href="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" style="display: inline-block;"><img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="42" height="42" /></a>
-<a target="_blank" href="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" style="display: inline-block;"><img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="jenkins" width="42" height="42" /></a>
-<a target="_blank" href="https://raw.githubusercontent.com/devicons/devicon/master/icons/terraform/terraform-original.svg" style="display: inline-block;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/terraform/terraform-original.svg" alt="terraform" width="42" height="42" /></a>
-<a target="_blank" href="https://raw.githubusercontent.com/devicons/devicon/master/icons/apachekafka/apachekafka-original.svg" style="display: inline-block;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/apachekafka/apachekafka-original.svg" alt="kafka" width="42" height="42" /></a>
-<a target="_blank" href="https://www.vectorlogo.zone/logos/prometheusio/prometheusio-icon.svg" style="display: inline-block;"><img src="https://www.vectorlogo.zone/logos/prometheusio/prometheusio-icon.svg" alt="prometheus" width="42" height="42" /></a>
-<a target="_blank" href="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" style="display: inline-block;"><img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="42" height="42" /></a>
-<a target="_blank" href="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" style="display: inline-block;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="42" height="42" /></a>
-<a target="_blank" href="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" style="display: inline-block;"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="42" height="42" /></a>
-<a target="_blank" href="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" style="display: inline-block;"><img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="42" height="42" /></a>
-<a target="_blank" href="https://www.vectorlogo.zone/logos/jestjsio/jestjsio-icon.svg" style="display: inline-block;"><img src="https://www.vectorlogo.zone/logos/jestjsio/jestjsio-icon.svg" alt="jest" width="42" height="42" /></a>
-<a target="_blank" href="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" style="display: inline-block;"><img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="42" height="42" /></a>
-<a target="_blank" href="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" style="display: inline-block;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="42" height="42" /></a>
-<a target="_blank" href="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" style="display: inline-block;"><img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="42" height="42" /></a>
-<a target="_blank" href="https://simpleicons.org/icons/langchain.svg" style="display: inline-block;"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v13/icons/langchain.svg" alt="langchain" width="42" height="42" style="background-color:#fff;border-radius:6px;padding:4px;" /></a>
-<a target="_blank" href="https://raw.githubusercontent.com/devicons/devicon/master/icons/graphql/graphql-plain.svg" style="display: inline-block;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/graphql/graphql-plain.svg" alt="graphql" width="42" height="42" /></a>
-<a target="_blank" href="https://simpleicons.org/icons/openai.svg" style="display: inline-block;"><img src="https://cdn.jsdelivr.net/npm/simple-icons@15/icons/openai.svg" alt="openai" width="42" height="42" style="background-color:#fff;border-radius:6px;padding:4px;" /></a>
-<a target="_blank" href="https://simpleicons.org/icons/anthropic.svg" style="display: inline-block;"><img src="https://cdn.jsdelivr.net/npm/simple-icons@v16/icons/anthropic.svg" alt="claude" width="42" height="42" style="background-color:#fff;border-radius:6px;padding:4px;" /></a>
-</p>
-<h2>⚡️ Where to find me</h2>
-<p>
-<!-- <a target="_blank" href="https://www.linkedin.com/in/hardik-joshi-7a9382196/" style="display: inline-block;"><img src="https://img.shields.io/badge/linkedin-logo?style=for-the-badge&logo=linkedin&logoColor=white&color=%230a77b6" alt="linkedin" /></a> -->
-<a target="_blank" href="https://hardikjoshiportfolio.framer.website/" style="display: inline-block;"><img src="https://img.shields.io/badge/Portfolio-Visit%20Website-black?style=for-the-badge&logo=framer&logoColor=white" alt="portfolio" /></a>
+  <a href="https://github.com/hardikjoshi746">
+    <picture>
+      <source media="(max-width: 656px) and (prefers-color-scheme:dark)" srcset="assets/header-phone-dark.svg">
+      <source media="(max-width: 656px)" srcset="assets/header-phone-light.svg">
+      <source media="(prefers-color-scheme: dark)" srcset="assets/header-desktop-dark.svg">
+      <source media="(min-width: 1px)" srcset="assets/header-desktop-light.svg">
+      <img alt="Hardik Joshi. I build AI agents, and the checks they have to pass. The animation shows tasks being routed to Claude Haiku, Sonnet or Opus. An agent check sends one back, and the rest pass tests and review and are merged." src="assets/header-phone-light.svg">
+    </picture>
+  </a>
 </p>
 
+I'm a software engineer working on multi-agent systems, RAG and LLM evaluation. I co-founded **Zeus AI**, where our agents saved customers 10+ hours a week of manual Salesforce work. I've also built React and Spring Boot applications at Ipser Labs and cloud infrastructure at Virim Infotech, and I have a master's in Information Systems from Northeastern.
+
+I care most about what happens after an agent says it's done: evaluation, tests, tracing and cost. In one project I cut token costs 4x. The best way to reach me is [LinkedIn](https://www.linkedin.com/in/hardikjoshi746).
+
+## Projects
+
+### [DevDocs Copilot](https://github.com/hardikjoshi746/DevDocs-Copilot)
+
+Ask a question about a codebase and get an answer with its sources. When the evidence is weak, it declines instead of guessing.
+
+<p>
+  <a href="https://github.com/hardikjoshi746/DevDocs-Copilot">
+    <picture>
+      <source media="(max-width: 656px) and (prefers-color-scheme:dark), (min-width: 768px) and (max-width: 900px) and (prefers-color-scheme:dark)" srcset="assets/devdocs-phone-dark.svg">
+      <source media="(max-width: 656px), (min-width: 768px) and (max-width: 900px)" srcset="assets/devdocs-phone-light.svg">
+      <source media="(prefers-color-scheme: dark)" srcset="assets/devdocs-desktop-dark.svg">
+      <source media="(min-width: 1px)" srcset="assets/devdocs-desktop-light.svg">
+      <img alt="DevDocs Copilot demo. Asked what BackgroundTasks does in FastAPI, it finds strong sources and answers with a citation. Asked who approved a billing change, it finds too little evidence and declines to answer." src="assets/devdocs-phone-light.svg">
+    </picture>
+  </a>
+</p>
+
+- **Search:** embeddings and BM25, then cross-encoder reranking
+- **In Claude Code:** an MCP server lets you ask without leaving your session
+- **Measured:** prompt tuning cut unnecessary refusals from 18% to 8% on 50 answerable questions
+- **Hardened:** prompt-injection checks, PII masking, OpenTelemetry traces and 100+ tests in CI
+
+### [InfraLogs](https://github.com/hardikjoshi746/InfraLogs)
+
+A self-hosted log platform I'm building now. The goal is to link errors across services and explain the likely cause in plain words.
+
+- [x] Three FastAPI services that fail about 1 request in 5, so there is error traffic to study
+- [x] One Docker image and Compose file that runs them all
+- [ ] Log shipper and a Redis Streams queue, with a dead letter queue for failed entries
+- [ ] Workers that clean up each entry and store it in Postgres
+- [ ] Root cause analysis with Claude Haiku, behind a rule-based filter that keeps costs low
+
+## Results from work
+
+| Result | How |
+| :-- | :-- |
+| **45%** faster agents | Sent simple tasks to Claude Haiku and Sonnet, and heavy research to Opus |
+| **40%** fewer errors | Added an agent that reviews AI-generated code before it reaches the tests |
+| **500+** APIs under test | Built an API test framework with 1,500+ automated tests that run in CI/CD |
+| **7,500+** concurrent requests | Load-tested the multi-agent system behind Zeus AI |
+| **50%** faster deployments | Automated releases with GitHub Actions and AWS CodePipeline |
+| **30%** faster API responses | Tuned Java Spring Boot services and their SQL schemas |
+
+## Stack
+
+**Languages** &nbsp; `Python` `TypeScript` `JavaScript` `Java` `Go` `SQL`
+
+**AI** &nbsp; `Claude API` `MCP` `RAG` `LangGraph` `LangChain` `AWS Bedrock`
+
+**Testing** &nbsp; `Playwright` `pytest` `Postman` `LLM evaluation` `load testing`
+
+**Backend and web** &nbsp; `FastAPI` `Spring Boot` `Node.js` `React` `PostgreSQL` `Redis`
+
+**Cloud** &nbsp; `AWS` `Docker` `Kubernetes` `Terraform` `GitHub Actions` `OpenTelemetry`
